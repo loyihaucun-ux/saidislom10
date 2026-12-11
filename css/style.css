@@ -1,0 +1,19 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0 auto;max-width:1000px;padding:20px;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif;transition:background .3s,color .3s}
+h1{margin:0;font-weight:400}h1 b{color:var(--main)}header,.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}header{justify-content:space-between}.row{justify-content:center;margin:14px 0}
+button,select,input,#page textarea{font:inherit;color:var(--text);background:transparent;border:1px solid var(--sub);border-radius:8px;padding:6px 12px;cursor:pointer}
+option{background:var(--bg)}button:hover,.on{color:var(--main);border-color:var(--main)}
+#live{color:var(--main);font-size:22px;gap:24px;min-height:34px}
+#box{position:relative;height:calc(var(--size)*4.8);overflow:hidden;font-family:var(--font);font-size:var(--size);line-height:1.6;color:var(--sub)}
+#text{position:relative;white-space:pre-wrap;transition:top .15s}#text span.ok{color:var(--text)}#text span.bad{color:#ff5c6c;background:#ff5c6c26}
+#input{position:absolute;inset:0;opacity:0;width:100%;height:100%;resize:none;font-size:16px}
+#caret{position:absolute;width:2px;height:1.3em;background:var(--main);pointer-events:none;animation:blink 1s infinite}
+.smooth #caret{transition:left .1s,top .1s}.block #caret{width:.6em;opacity:.4}.underline #caret{width:.6em;height:3px;margin-top:1.15em}
+#box:not(:focus-within){opacity:.6}
+#kb{margin-top:20px;font-family:monospace}#kb div{display:flex;justify-content:center;gap:5px;margin:5px}
+#kb span{min-width:42px;padding:9px 6px;text-align:center;border:1px solid var(--sub);border-radius:6px;transition:.1s}
+#kb .hit{background:var(--main);color:var(--bg);transform:scale(.92)}#kb .miss{background:#ff5c6c;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.stats b{display:block;font-size:2em;color:var(--main)}
+svg{width:100%;height:130px;border-bottom:1px solid var(--sub)}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:5px;border-bottom:1px solid #8884}
+#page{animation:in .3s}@keyframes in{from{opacity:0;transform:translateY(10px)}}@keyframes blink{50%{opacity:.2}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

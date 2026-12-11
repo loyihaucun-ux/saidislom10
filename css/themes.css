@@ -1,0 +1,10 @@
+:root[data-theme=dark]{--bg:#1b1c1f;--sub:#66686e;--text:#e6e6e6;--main:#e8b931}
+:root[data-theme=light]{--bg:#f5f4ef;--sub:#8d8f94;--text:#222326;--main:#a87900}
+:root[data-theme=matrix]{--bg:#020a02;--sub:#276b2f;--text:#9dffa6;--main:#20e040}
+:root[data-theme=dracula]{--bg:#282a36;--sub:#6272a4;--text:#f8f8f2;--main:#bd93f9}
+:root[data-theme=ocean]{--bg:#062c43;--sub:#5c8aa3;--text:#e3f6ff;--main:#2fd0c8}
+:root[data-theme=midnight]{--bg:#0b1026;--sub:#4d5780;--text:#dfe3ff;--main:#7f8cff}
+:root[data-theme=sunset]{--bg:#2b1626;--sub:#8c6076;--text:#ffe9dd;--main:#ff8a5b}
+:root[data-theme=forest]{--bg:#14231a;--sub:#5d7a64;--text:#e4f0df;--main:#a8d65c}
+:root[data-theme=cyberpunk]{--bg:#12041f;--sub:#77508f;--text:#f4eaff;--main:#ff2e97}
+:root[data-theme=nord]{--bg:#2e3440;--sub:#6c7a96;--text:#eceff4;--main:#88c0d0}
